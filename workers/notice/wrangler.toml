@@ -1,0 +1,14 @@
+name = "pjh-hub-notice"
+main = "index.js"
+compatibility_date = "2024-01-01"
+
+[[kv_namespaces]]
+binding = "NOTICES"
+id = "aef1bfec3df04f4299d8800be261e1e3"
+
+[[kv_namespaces]]
+binding = "AUDIT_LOGS"
+id = "67ac4c524b6d4834b682024cd275cfe2"
+
+[vars]
+ENVIRONMENT = "production"
